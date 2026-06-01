@@ -1,0 +1,79 @@
+.problema {
+  grid-area: a1;
+  background-color: blue;
+  color: gold;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.datos {
+  grid-area: a2;
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.formulas {
+  grid-area: a3;
+  background-color: darkcyan;
+  color: white;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.calculos {
+  grid-area: a4;
+  background-color: indigo;
+  color: white;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.resultado {
+  grid-area: a5;
+  background-color: darkgreen;
+  color: white;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+#contenedor {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  grid-template-areas:
+    "a1 a1 a1 a1"
+    "a2 a2 a3 a3"
+    "a4 a4 a5 a5";
+  gap: 15px;
+  min-height: 100%;
+}
+
+.acerca {
+  grid-template-areas:
+    "a1 a1 a1 a1"
+    "a5 a5 a5 a5" !important;
+}
+
+@media (max-width: 800px) {
+  #contenedor {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "a1"
+      "a2"
+      "a3"
+      "a4"
+      "a5";
+  }
+
+  ul li {
+    display: block;
+    margin: 8px 0;
+  }
+
+  header {
+    display: block;
+    padding: 10px;
+  }
+}
